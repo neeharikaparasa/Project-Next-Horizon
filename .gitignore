@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# Internal meeting material and extracted data: never commit (repo is public)
+private/
+material/
+*.docx
+*.xlsx
+*.pnh.json
+.env*
